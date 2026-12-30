@@ -1,4 +1,4 @@
-# socratic-reading
+# socratic-book-reading
 
 [English](README.md) | 中文 · [Research Skillbox 总导航](https://github.com/windyvictor/research-skillbox)
 
@@ -8,6 +8,8 @@
 
 以艾德勒「四层次阅读」为流程骨架，以四个基本问题（苏格拉底式追问链）为思考引擎，
 融合《越读者》选书体系与《高效能阅读》速读产出法。
+
+只处理书籍，包括单独的章节和教材。读论文用 `research-paper-reading`。本技能原名 `socratic-reading`。
 
 ## 你会得到什么
 
@@ -38,12 +40,14 @@
 ## 内容结构
 
 ```text
-socratic-reading/
+socratic-book-reading/
 ├── SKILL.md
+├── CHANGELOG.md              # 修订记录与维护说明
 ├── references/
 │   ├── adler-model.md        # 艾德勒四层次阅读模型
 │   ├── socratic-toolkit.md   # 苏格拉底追问工具箱
-│   └── reading-practice.md   # 分层次阅读实操
+│   ├── reading-practice.md   # 分层次阅读实操
+│   └── reading-feedback.md   # 复述、反馈与迁移
 └── assets/
     └── reading-worksheet.md  # 阅读工作表（可填写）
 ```
@@ -73,8 +77,8 @@ socratic-reading/
 ## 安装
 
 ```bash
-git clone https://github.com/windyvictor/socratic-reading.git
-ln -s "$PWD/socratic-reading" ~/.agents/skills/socratic-reading
+git clone https://github.com/windyvictor/socratic-book-reading.git
+ln -s "$PWD/socratic-book-reading" ~/.agents/skills/socratic-book-reading
 ```
 
 其他宿主请把仓库放入对应的 skills 目录。

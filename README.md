@@ -1,8 +1,8 @@
-# socratic-reading
+# socratic-book-reading
 
 English | [中文](README.cn.md) · [Research Skillbox](https://github.com/windyvictor/research-skillbox)
 
-A book-reading skill that combines Socratic questioning with Adler's levels of reading. It supports interactive co-reading, one-shot interpretation, inspectional reading, analytical reading, syntopical reading, and comprehension checks.
+A book-reading skill that combines Socratic questioning with Adler's levels of reading. It supports interactive co-reading, one-shot interpretation, inspectional reading, analytical reading, syntopical reading, and comprehension checks. It covers books only, including single chapters and textbooks. The skill was previously named `socratic-reading`.
 
 ## Why this skill
 
@@ -39,7 +39,8 @@ Interactive co-reading waits for the reader's actual answer and gives targeted f
 - `references/socratic-toolkit.md`: questioning and comprehension tools
 - `references/reading-feedback.md`: recall, correction, and transfer
 - `assets/reading-worksheet.md`: optional worksheet
-- `evals/`: behavioral cases
+- `evals/`: trigger and behavioral cases
+- `CHANGELOG.md`: revision history and maintenance notes
 
 ## Core rule
 
@@ -48,8 +49,8 @@ Record the material actually available. A table of contents, abstract, or single
 ## Install
 
 ```bash
-git clone https://github.com/windyvictor/socratic-reading.git
-ln -s "$PWD/socratic-reading" ~/.agents/skills/socratic-reading
+git clone https://github.com/windyvictor/socratic-book-reading.git
+ln -s "$PWD/socratic-book-reading" ~/.agents/skills/socratic-book-reading
 ```
 
 ## License

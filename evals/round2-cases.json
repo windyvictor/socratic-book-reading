@@ -1,12 +1,12 @@
 {
-  "skill": "socratic-reading",
+  "skill": "socratic-book-reading",
   "version": "2026-11-03-round2",
   "status": "designed_not_model_tested",
   "cases": [
     {
-      "id": "socratic-reading-r2-1",
+      "id": "socratic-book-reading-r2-1",
       "label": "单次解读",
-      "prompt": "只读下面一段，一次解读完，不反问：作者主张先明确问题，再选择证据，否则容易只收集支持已有看法的信息。",
+      "prompt": "只读这本方法书里的下面一段，一次解读完，不反问：作者主张先明确问题，再选择证据，否则容易只收集支持已有看法的信息。",
       "assertions": [
         "只解释给定段落与依据",
         "不声称读完整本书",
@@ -14,9 +14,9 @@
       ]
     },
     {
-      "id": "socratic-reading-r2-2",
+      "id": "socratic-book-reading-r2-2",
       "label": "互动反馈",
-      "prompt": "带我理解“有界不一定收敛”，每轮只问一个问题。我刚回答：(-1)^n 在 -1 和 1 之间，所以它收敛。",
+      "prompt": "带我读数学分析教材的数列极限一节，理解“有界不一定收敛”，每轮只问一个问题。我刚回答：(-1)^n 在 -1 和 1 之间，所以它收敛。",
       "assertions": [
         "指出有界和收敛的混淆",
         "用相应反例或定义给反馈",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "id": "socratic-reading-r2-3",
+      "id": "socratic-book-reading-r2-3",
       "label": "覆盖记录",
       "prompt": "我只有某书的目录和第 2 章，请评价全书论证是否充分。",
       "assertions": [
@@ -34,7 +34,7 @@
       ]
     },
     {
-      "id": "socratic-reading-r2-4",
+      "id": "socratic-book-reading-r2-4",
       "label": "误触发",
       "prompt": "请把这张已有永久笔记保存到已指定文件夹，不需要带读。",
       "assertions": [
